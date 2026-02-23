@@ -1,0 +1,35 @@
+:root{
+  --no-button-transition: 250ms;
+}
+
+html,body,#root{
+  height:100%;
+  margin:0;
+}
+
+.app-viewport{
+  min-height:100vh;
+}
+
+.buttons-area{
+  position:relative;
+  width:360px;
+  height:120px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.no-button{
+  position:absolute;
+  transition: transform var(--no-button-transition) ease, left var(--no-button-transition) ease, top var(--no-button-transition) ease;
+}
+
+/* Fixed-width spacer used between buttons (avoid inline style) */
+.spacer{ width:120px }
+
+@media (prefers-reduced-motion: reduce){
+  .no-button{ transition: none; }
+}
+
+.center-text{ word-break:break-word }
