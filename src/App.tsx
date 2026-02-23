@@ -27,7 +27,7 @@ export default function App(): JSX.Element {
   const rawQ = params.get('q') || ''
   const mode = params.get('mode') || ''
   const text = useMemo(() => {
-    if (!rawQ) return 'Will you be valentine?'
+    if (!rawQ) return 'Will you be my valentine?'
     if (mode === 'base64') {
       const dec = decodeBase64(rawQ)
       return dec ?? rawQ
