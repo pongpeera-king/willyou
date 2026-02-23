@@ -33,3 +33,20 @@ html,body,#root{
 }
 
 .center-text{ word-break:break-word }
+
+/* Floating tip button (bottom-right) */
+.tip-button{
+  text-align: right;
+  font-size: smaller;
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  z-index:1050;
+  display:inline-block;
+}
+.tip-button img{
+  height:40px;
+  display:block;
+  border-radius:8px;
+  transition:transform 160ms ease;
+}
