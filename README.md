@@ -1,15 +1,36 @@
+He/She will have no choice but to say YES!!!
+
 How to use
 
-This is a simple, user-facing guide for the interactive "Will you be my valentine?" page. Replace the site placeholder `https://xxx` with your live site URL after you host it.
+This is a simple website for asking a Yes or No question but the No button always move away from the cursor! (or touch on mobile).
 
-- **Open the site:** Visit https://xxx/
+[Website](https://tuquieres.netlify.app/)
+
+
+- **Open the site:** Visit https://tuquieres.netlify.app/
 - **Default message:** If no query is provided the page shows "Will you be my valentine?"
-- **Customize the message:** Add a `q` query parameter to the URL to change the displayed text. Example:
+- **Customize the message:** You can change the question by adding a `q=` and then type whatever you want to ask. 
 
-	https://xxx/?q=I%20love%20you
+How to use
 
-	(Make sure to URL-encode spaces and special characters.)
-- **Buttons behavior:** Click **Yes** to trigger the celebration GIF. Hover over **No** and the button will dodge your cursor.
-- **Optional — encode your message:** If you want to pre-encode your message, use this encoder: https://www.base64encode.org/ then paste the encoded text into the `q` parameter (URL-encode the encoded string if necessary).
+1. Copy this url `https://tuquieres.netlify.app/?q=`
+2. Type whatever question you would like to ask behind `=`
 
-That's all — update `https://xxx` with your hosted site URL when ready.
+Example:
+
+	https://tuquieres.netlify.app/?q=Do you love me?
+
+	This will display `Do you love me?`
+
+- **Optional — encode your message:** If you don't want your message to be visible before clicking, 
+1. Go to this [encoder](https://www.base64encode.org/) website
+2. Type your question on the top input box
+3. Click `Encode`
+4. Copy the output from bottom input box
+5. Paste the text you just copied behind this url `https://tuquieres.netlify.app/?mode=base64&q=`.
+
+Example:
+
+	https://tuquieres.netlify.app/?mode=base64&q=RG8geW91IGxvdmUgbWU/
+
+	This will display `Do you love me?`
